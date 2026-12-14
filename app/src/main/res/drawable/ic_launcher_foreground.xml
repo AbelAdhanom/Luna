@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Hair Silhouette (Back) -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M30,22 C42,12 70,12 85,28 C95,38 98,60 92,85 C88,95 78,102 65,105 L25,105 C18,85 20,40 30,22 Z" />
+
+    <!-- Flowing Hair Strands (Dark Slate) -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M35,18 C50,10 75,15 88,32 C96,44 94,68 88,90 C78,100 55,102 45,98 C35,88 28,60 35,18 Z" />
+
+    <!-- Face Profile (Soft Porcelain Tint) -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M46,40 C52,40 58,45 60,52 C61,56 59,62 56,66 C52,70 47,72 44,70 C42,67 43,60 44,54 C45,48 44,42 46,40 Z" />
+
+    <!-- Closed Eye & Eyelashes (Dark Slate/Black) -->
+    <path
+        android:strokeColor="#0F172A"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M48,50 Q52,54 55,51" />
+
+    <!-- Crimson Lips Touch -->
+    <path
+        android:fillColor="#9F1239"
+        android:pathData="M45,64 Q48,66 50,64 Q48,67 45,64 Z" />
+
+    <!-- Glowing Blue Water Tear Drop Stream -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M52,52 Q53,60 51,68 Q50,74 49,80" />
+
+    <!-- Crystalline Water Droplet at End of Tear -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M49,78 C51,78 52,80 52,82 C52,84 50,86 49,86 C48,86 46,84 46,82 C46,80 47,78 49,78 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48.5,80.5 C49,80.5 49.5,81 49.5,81.5 C49.5,82 49,82.5 48.5,82.5 C48,82.5 47.5,82 47.5,81.5 C47.5,81 48,80.5 48.5,80.5 Z" />
+
+    <!-- Front Flowing Hair Layers -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M32,25 Q45,35 42,55 Q38,75 30,95 Q25,85 24,60 Z" />
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M65,22 Q75,32 78,50 Q80,70 85,100 Q75,98 70,80 Q72,55 65,22 Z" />
+
+    <!-- Crimson Red Jacket / Collar Accent -->
+    <path
+        android:fillColor="#BE123C"
+        android:pathData="M35,88 L48,105 L62,105 L52,90 Z" />
+    <path
+        android:fillColor="#881337"
+        android:pathData="M38,92 L46,105 L54,105 L48,94 Z" />
+
+    <!-- Silver Cross Earring Detail -->
+    <path
+        android:strokeColor="#CBD5E1"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M68,54 L68,66 M65,58 L71,58" />
+
+</vector>
